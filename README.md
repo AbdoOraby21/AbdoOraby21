@@ -66,6 +66,7 @@ class Abdo:
 | 🎓 Student ID Processing | OpenCV pipeline for face detection and ID-photo alignment with DB integration | Python, OpenCV |
 | 💬 AI Chatbot System | Logic-based chatbot answering user queries with applied AI reasoning | Python, NLP |
 | ✈️ Flight Delay Analysis | Big-data ML pipeline on 1M+ records | PySpark, Databricks |
+| [🛣️ DriveVision AI](https://github.com/AbdoOraby21/DriveVision-AI-) · [Live ↗](https://backend-kappa-eosin-64.vercel.app) | Road-scene semantic segmentation (U-Net + ResNet34 on CamVid, 31 classes) with image and video inference through a web UI | PyTorch, FastAPI, React |
 
 ### 🌐 Web &amp; Full-Stack
 | Project | What it does | Tech |
@@ -74,6 +75,9 @@ class Abdo:
 | [🌱 AgriGuard](https://github.com/AbdoOraby21/AgriGuard-Node) | Smart-agriculture project (soil sensing + AI + app) | JavaScript |
 | [🌐 Portfolio](https://github.com/AbdoOraby21/abdo-portfolio) · [Live ↗](https://abdo-oraby.myftp.org) | My personal portfolio site | HTML, CSS |
 | 🎓 Student Registration System | Multi-role registration with face detection, JWT auth, role-based access | Flask, PostgreSQL |
+| [🚀 SHIP IT?! AI Reality Check](https://github.com/AbdoOraby21/ship-it-real) · [Live ↗](https://ship-it-real.vercel.app) | GDG event experience: Gemini generates a website live, then a Deploy scan shows prototype vs. production | Node.js, Gemini API |
+| [👾 DEVELOPER.exe](https://github.com/AbdoOraby21/DEVELOPER.exe) · [Live ↗](https://abdooraby21.github.io/DEVELOPER.exe/) | Bilingual (EN/AR) cyberpunk developer-personality quiz with a downloadable identity card | JavaScript, Canvas API |
+| [📡 IoT Study Pack](https://github.com/AbdoOraby21/iot-study) · [Live ↗](https://abdooraby21.github.io/iot-study/) | Arabic summaries and practice questions for IoT lectures 2 to 5 | HTML |
 
 ### 🔌 Robotics &amp; Embedded
 | Project | What it does | Tech |
