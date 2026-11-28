@@ -25,11 +25,11 @@ class Abdo:
     speaks    = ["العربية", "English"]
 
     def current_focus(self):
-        return "Graduation project: AI home-safety agent on Jetson Nano"
+        return "Graduation project: a glove that translates sign language"
 ```
 
 ### 🔭 Currently
-- 🏠 Building my **graduation project**: an AI home-safety agent (vision + audio + mobile app)
+- 🧤 Building my **graduation project**: a **sign language translation glove** (flex sensors + IMU + ESP32 + BLE + Flutter app + ML)
 - 🌱 Working on **AgriGuard / Azra3**: smart soil sensor + AI + app
 - 📱 Leading the **mobile (Flutter)** side of a fleet/trip dispatch app
 - 💼 Taking on freelance web, AI and Flutter work
