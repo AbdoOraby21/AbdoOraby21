@@ -66,7 +66,7 @@ class Abdo:
 | 🎓 Student ID Processing | OpenCV pipeline for face detection and ID-photo alignment with DB integration | Python, OpenCV |
 | 💬 AI Chatbot System | Logic-based chatbot answering user queries with applied AI reasoning | Python, NLP |
 | ✈️ Flight Delay Analysis | Big-data ML pipeline on 1M+ records | PySpark, Databricks |
-| [🛣️ DriveVision AI](https://github.com/AbdoOraby21/DriveVision-AI-) · [Live ↗](https://backend-kappa-eosin-64.vercel.app) | Road-scene semantic segmentation (U-Net + ResNet34 on CamVid, 31 classes) with image and video inference through a web UI | PyTorch, FastAPI, React |
+| [🛣️ DriveVision AI](https://github.com/AbdoOraby21/DriveVision-AI-) · [Live ↗](https://frontend-mocha-chi-91.vercel.app/) | Road-scene semantic segmentation (U-Net + ResNet34 on CamVid, 31 classes) with image and video inference through a web UI | PyTorch, FastAPI, React |
 
 ### 🌐 Web &amp; Full-Stack
 | Project | What it does | Tech |
