@@ -73,8 +73,15 @@ class Abdo:
 |---------|--------------|------|
 | [☪️ ذِكْر Islamic Prayer App](https://github.com/AbdoOraby21/islamic-prayer-web-application) · [Live ↗](https://islamic-prayer-web-application.vercel.app/) | Digital tasbih, Quran khatma tracker, interactive quiz, animated duas (PWA) | React, TypeScript, Tailwind |
 | 🌾 Azra3 (AgriGuard): [Node Demo](https://github.com/AbdoOraby21/AgriGuard-Node) · [Dashboard](https://github.com/AbdoOraby21/agriguard) · [Live Dashboard ↗](https://agriguard-rho.vercel.app/) · [Live 3D Demo ↗](https://agri-guard-ivory.vercel.app/) | Wireless soil-monitoring node with an AI-powered dashboard: live readings, alerts, analytics, and a 3D exploded view of the device | IoT, React, Three.js, Recharts |
-| [🍳 Asmaa Design Kitchen](https://github.com/AbdoOraby21/Asmaa-design-kitchen) · [Live ↗](https://asmaadesignkitchen.com) | Kitchen manufacturer website: project gallery, blog, FAQ, and a price-per-square-meter calculator with full SEO | Next.js, TypeScript, PostgreSQL, Drizzle |
-| [🛋️ Ahmed Tarraf Interior Design](https://github.com/AbdoOraby21/TARRAF-NEW) | Bilingual website for an interior design and turnkey finishing office: services, work process, projects gallery, WhatsApp booking | React, Vite, TypeScript, Tailwind |
+| [🍳 Asmaa Design Kitchen](https://github.com/AbdoOraby21/Asmaa-design-kitchen) · [Live ↗](https://asmaadesignkitchen.com) · [Vercel ↗](https://asmaa-design-kitchen-abdo-oraby-s-projects.vercel.app/) | Kitchen manufacturer website: project gallery, blog, FAQ, and a price-per-square-meter calculator with full SEO | Next.js, TypeScript, PostgreSQL, Drizzle |
+| [🛋️ Ahmed Tarraf Interior Design](https://github.com/AbdoOraby21/TARRAF-NEW) · [Live ↗](https://tarraf-new.vercel.app/) | Bilingual website for an interior design and turnkey finishing office: services, work process, projects gallery, WhatsApp booking | React, Vite, TypeScript, Tailwind |
+| [♻️ ReNova](https://renova-platform.myvnc.com) · [Live ↗](https://renova-platform.myvnc.com) | Smart marketplace for scrap and recycled products: Supabase auth, product catalog, orders, admin dashboard | React, TypeScript, Supabase, Zustand |
+| [🛒 Engineering Lab Store](https://github.com/AbdoOraby21/engineering-lab) | E-commerce platform for electronic components in Egypt: React storefront, Express API, PostgreSQL via Prisma | React, Vite, Express, PostgreSQL, Prisma |
+| [👰 AL AGGAD Bridal Boutique](https://github.com/AbdoOraby21/AL-AGGAD) · [Live ↗](https://al-aggad.vercel.app/) | Bilingual (AR RTL / EN) wedding-dress sales and rentals: catalog, checkout, overlap-safe rental reservations, WhatsApp inquiries, role-based admin | React, TypeScript, Supabase, Tailwind |
+| [📚 Private Tutoring Platform](https://github.com/AbdoOraby21/edu-platform) · [Live ↗](https://edu-platform-delta-ten.vercel.app/) | Learning platform for a private tutor: chapter-based lessons, video player, interactive quizzes | React, Vite, TypeScript, Tailwind |
+| [🌱 براعم الإيمان Kids Islamic App](https://github.com/AbdoOraby21/islamic-kids-educational-app) · [Live ↗](https://slamic-kids-educational-app.vercel.app/welcome) | Cartoon-style PWA teaching children aged 4 to 10 prayer, Quran and Islamic values, with audio, mini-games, stars and badges | React, PWA, Zustand, Framer Motion |
+| [🎨 Funoon Arts Platform](https://github.com/AbdoOraby21/funoon-arts-platform-development) | Multi-discipline arts platform: portfolios, exams, courses with certificates, workshops, offers, admin panel | Next.js, PostgreSQL, Drizzle |
+| [🛡️ Security Bundle Builder](https://github.com/AbdoOraby21/Bundle-Builder) | React prototype for configuring a home security bundle with shared state across steps and a review summary | React, TypeScript, Tailwind |
 | [🌐 Portfolio](https://github.com/AbdoOraby21/abdo-portfolio) · [Live ↗](https://abdo-oraby.myftp.org) | My personal portfolio site | HTML, CSS |
 | 🎓 Student Registration System | Multi-role registration with face detection, JWT auth, role-based access | Flask, PostgreSQL |
 | [🚀 SHIP IT?! AI Reality Check](https://github.com/AbdoOraby21/ship-it-real) · [Live ↗](https://ship-it-real.vercel.app) | Interactive experience: Gemini generates a website live, then a Deploy scan shows prototype vs. production | Node.js, Gemini API |
@@ -84,6 +91,7 @@ class Abdo:
 ### 🔌 Robotics &amp; Embedded
 | Project | What it does | Tech |
 |---------|--------------|------|
+| 🧤 Sign Language Translation Glove (graduation project) | Wearable glove reading hand gestures with flex sensors and an IMU, streaming over BLE to a Flutter app that translates sign language with ML | ESP32, BLE, Flutter, ML |
 | 🦾 Robotic Arm Control | Multi-DoF arm with synchronized servo control for object manipulation | Arduino, C++ |
 | 🚗 Obstacle-Avoiding Car | Ultrasonic sensing + servo scanning for autonomous 4WD navigation | Arduino, C++ |
 | 🏁 Line-Following Robot | IR sensors with real-time motor correction to follow a track | Arduino, C++ |
