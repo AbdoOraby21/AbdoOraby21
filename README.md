@@ -72,7 +72,9 @@ class Abdo:
 | Project | What it does | Tech |
 |---------|--------------|------|
 | [☪️ ذِكْر Islamic Prayer App](https://github.com/AbdoOraby21/islamic-prayer-web-application) · [Live ↗](https://islamic-prayer-web-application.vercel.app/) | Digital tasbih, Quran khatma tracker, interactive quiz, animated duas (PWA) | React, TypeScript, Tailwind |
-| [🌱 AgriGuard](https://github.com/AbdoOraby21/AgriGuard-Node) | Smart-agriculture project (soil sensing + AI + app) | JavaScript |
+| 🌾 Azra3 (AgriGuard): [Node Demo](https://github.com/AbdoOraby21/AgriGuard-Node) · [Dashboard](https://github.com/AbdoOraby21/agriguard) · [Live Dashboard ↗](https://agriguard-rho.vercel.app/) · [Live 3D Demo ↗](https://agri-guard-ivory.vercel.app/) | Wireless soil-monitoring node with an AI-powered dashboard: live readings, alerts, analytics, and a 3D exploded view of the device | IoT, React, Three.js, Recharts |
+| [🍳 Asmaa Design Kitchen](https://github.com/AbdoOraby21/Asmaa-design-kitchen) · [Live ↗](https://asmaadesignkitchen.com) | Kitchen manufacturer website: project gallery, blog, FAQ, and a price-per-square-meter calculator with full SEO | Next.js, TypeScript, PostgreSQL, Drizzle |
+| [🛋️ Ahmed Tarraf Interior Design](https://github.com/AbdoOraby21/TARRAF-NEW) | Bilingual website for an interior design and turnkey finishing office: services, work process, projects gallery, WhatsApp booking | React, Vite, TypeScript, Tailwind |
 | [🌐 Portfolio](https://github.com/AbdoOraby21/abdo-portfolio) · [Live ↗](https://abdo-oraby.myftp.org) | My personal portfolio site | HTML, CSS |
 | 🎓 Student Registration System | Multi-role registration with face detection, JWT auth, role-based access | Flask, PostgreSQL |
 | [🚀 SHIP IT?! AI Reality Check](https://github.com/AbdoOraby21/ship-it-real) · [Live ↗](https://ship-it-real.vercel.app) | Interactive experience: Gemini generates a website live, then a Deploy scan shows prototype vs. production | Node.js, Gemini API |
