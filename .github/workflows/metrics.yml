@@ -6,9 +6,15 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
+    paths-ignore:
+      - github-metrics.svg
 
 permissions:
   contents: write
+
+concurrency:
+  group: metrics
+  cancel-in-progress: false
 
 jobs:
   metrics:
